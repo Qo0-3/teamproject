@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Budget Calculator</title>
+<style>
+    body {
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+        background-color: white
+        margin-top 50px;
+    } 
+
+    h1 {
+        color:rgb(8, 21, 139)
+    }
+
+    p{
+        color: rgb(17, 28, 134)
+    }
+
+    button {
+        background-color: rgb(4, 43, 114);
+        color: White;
+        border: none;
+        padding: 10px 24px;
+        font-size: 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button:cover {
+        background-color: White;
+    }
+
+    .step {
+         background-color: #d5cbf1;
+         padding: 10px;
+         margin: 10px;
+         border-radius: 8px;
+    }
+    
+    .step {
+     border: 1px solid rgb(201, 198, 198);
+    }
+
+    .step:hover {
+     background-color: #e9dcff;
+    }
+</style>
+</head>
+<button onclick="nextslide()">Start</button>
+</html>
